@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web-Based Hotel Reservation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Hotel<span>Ease</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Smart. Simple. Contactless.</h1>
+      <p>Experience quick and hassle-free hotel booking with our digital reservation platform.</p>
+      <a href="booking.html" class="btn">Book Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 HotelEase | Developed by Code Alchemists Team</p>
+  </footer>
+
+  <!-- Chatbot Interface -->
+  <div id="chatbot-container">
+    <button id="chatbot-toggle" class="chatbot-toggle">
+      <i class="fas fa-comments"></i>
+    </button>
+    <div id="chatbot-window" class="chatbot-window">
+      <div class="chatbot-header">
+        <h3>HotelEase AI Assistant</h3>
+        <button id="chatbot-close">&times;</button>
+      </div>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <div class="chatbot-input">
+        <input type="text" id="chatbot-input-field" placeholder="Ask me anything about our services...">
+        <button id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
